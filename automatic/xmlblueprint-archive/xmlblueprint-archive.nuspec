@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>xmlblueprint-archive</id>
-    <version>18.2021.12.15</version>
+    <version>22.2026.8.17</version>
     <packageSourceUrl>https://github.com/stablestud/au-packages/tree/master/automatic/xmlblueprint-archive</packageSourceUrl>
     <title>XMLBlueprint (Archive)</title>
     <authors>Monkfish XML Software</authors>

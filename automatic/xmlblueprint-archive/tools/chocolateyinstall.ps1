@@ -1,9 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url32        = 'https://filedn.eu/l6hrQdIONMfS36XFW6FwzhS/xmlblueprint-archive-18.2021.12.15.exe'
-$checksum32   = '38d21b01f9939382ed9a127fabc2ac1c01a2d939bdd8b5c8dafd17f904b88a65'
+$url32        = 'https://filedn.eu/l6hrQdIONMfS36XFW6FwzhS/xmlblueprint-archive-22.2026.08.17.exe'
+$checksum32   = 'c6648d1d56f1375828b56d0b55d4d9ddba57800eb9f27fcdab6103ebf8755a2e'
 $url64        = ''
-$checksum64   = '38d21b01f9939382ed9a127fabc2ac1c01a2d939bdd8b5c8dafd17f904b88a65'
+$checksum64   = 'c6648d1d56f1375828b56d0b55d4d9ddba57800eb9f27fcdab6103ebf8755a2e'
 $installerArgs = $env:ChocolateyPackageParameters
 
 $packageArgs = @{
