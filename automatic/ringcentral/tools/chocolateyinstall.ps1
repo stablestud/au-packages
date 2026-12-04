@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $url64      = 'https://app.ringcentral.com/download/RingCentral-x64.msi'
-$checksum64 = 'F28A79DD8736D24C49EAEB12B18D30462C739538F91679EA8739C0830510D61D'
+$checksum64 = '3B3E68D65417F9C87074D410D8D2DCAC2133D279D9BB926D2E16D8987E9BFE04'
 $checksumType64 = 'sha256'
 
 $packageArgs = @{
